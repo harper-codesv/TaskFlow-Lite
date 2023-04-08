@@ -27,9 +27,10 @@ Work in progress and changing frequently. Expect rough edges and incomplete piec
 
 For now there is no packaging or installation story. You can clone the repository and run Python files directly.
 
+Once the package is on your `PYTHONPATH`, you can run a small demo flow:
+
 ```bash
-python -m taskflow_lite.examples.hello_flow
+python -m taskflow_lite.cli --name "TaskFlow Lite"
 ```
 
-This command will be available once the core library and examples are in place.
-
+The CLI will print the outputs of each step in the demo flow.
