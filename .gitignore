@@ -1,6 +1,5 @@
 __pycache__/
-.venv/
 *.pyc
-*.pyo
+.venv/
 .DS_Store
-
+*.pyo
