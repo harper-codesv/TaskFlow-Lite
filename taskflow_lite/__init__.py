@@ -44,6 +44,9 @@ class Flow:
         self.steps.append((name, task))
         return self
 
+    def step_names(self):
+        return [name for name, _ in self.steps]
+
     def run(self, initial_context=None):
         context = dict(initial_context or {})
         outputs = {}
