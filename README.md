@@ -21,7 +21,7 @@ This project is intentionally minimal and focused on learning and experimentatio
 
 ## Status
 
-Work in progress and changing frequently. Expect rough edges and incomplete pieces.
+Work in progress and changing frequently. Expect rough edges and incomplete pieces. The code is intentionally small enough to read in one sitting.
 
 ## Getting Started
 
